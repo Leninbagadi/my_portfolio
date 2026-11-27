@@ -27,7 +27,7 @@ public class ClientReview {
     @Column(nullable = false)
     private int rating;
 
-    @Column(columnDefinition = "NVARCHAR(MAX)", nullable = false)
+    @Column(columnDefinition = "TEXT", nullable = false)
     private String comment;
 
     @Column(nullable = false)

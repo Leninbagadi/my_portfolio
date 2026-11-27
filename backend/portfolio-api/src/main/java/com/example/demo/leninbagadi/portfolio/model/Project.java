@@ -25,7 +25,7 @@ public class Project {
     @Column(nullable = false)
     private String category;
 
-    @Column(columnDefinition = "NVARCHAR(MAX)", nullable = false)
+    @Column(columnDefinition = "TEXT", nullable = false)
     private String summary;
 
     @Column(nullable = false)

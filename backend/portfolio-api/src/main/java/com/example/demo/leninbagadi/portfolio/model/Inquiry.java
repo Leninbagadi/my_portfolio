@@ -25,7 +25,7 @@ public class Inquiry {
     @Column(nullable = false)
     private String budgetTier;
 
-    @Column(columnDefinition = "NVARCHAR(MAX)", nullable = false)
+    @Column(columnDefinition = "TEXT", nullable = false)
     private String message;
 
     @Column(nullable = false)
